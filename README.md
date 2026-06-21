@@ -219,5 +219,4 @@ Comparação dos tempos de execução e análise do ganho computacional proporci
 * Código-fonte completo;
 * Executável do programa;
 * README contendo instruções de execução;
-* Vídeo demonstrando o funcionamento;
 * Relatório contendo resultados, análises e comparações (opcional para trabalho em dupla).
