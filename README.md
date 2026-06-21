@@ -124,7 +124,7 @@ Projeto/
 │
 ├── README.txt
 │
-└── requirements.txt
+└── RelatórioDaAtividade.md
 ```
 
 ---
